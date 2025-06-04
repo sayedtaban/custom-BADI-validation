@@ -63,7 +63,7 @@ FUNCTION zbapi_po_validation.
         ls_return-type = 'E'.
         ls_return-id = 'ZMM_CC_VALIDATION'.
         ls_return-number = '002'.
-        ls_return-message = lv_error->get_text( ).
+        ls_return-message = lx_error->msgv1.
         APPEND ls_return TO et_return.
     ENDTRY.
 
